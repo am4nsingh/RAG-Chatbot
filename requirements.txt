@@ -5,34 +5,15 @@ langchain-community
 langchain-huggingface
 langchain-ollama
 
-# Vector store & sparse search
+# Vector store and embeddings
 chromadb
-rank-bm25
-
-# Embeddings & re-ranking
 sentence-transformers
-huggingface-hub
 
-# PDF & document processing
-unstructured[pdf]
-pdfminer.six
-pillow
-pdf2image
-
-# Text / HTML processing
-beautifulsoup4
-tabulate
+# Document loading (DirectoryLoader)
+unstructured
 
 # UI
 streamlit
-
-# Ollama client
-ollama
-
-# Utilities
-numpy
-pandas
-tqdm
 
 # Notebook
 ipython
